@@ -6,7 +6,7 @@
 | [Homework](Homework/) | Optional assignments for exam preparation |
 | [Slides](Slides/) | Slides accompanying class discussion |
 | [Files](Files/) | Source code and other downloadable files |
-| [Links](Links/) | Supplementary readings and external resources |
+| [External](External/) | External resources |
 
 Materials will be added and updated throughout the semester. Check back regularly for new content.
 
