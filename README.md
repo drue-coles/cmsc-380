@@ -8,7 +8,7 @@
 | [Files](Files/) | Source code and other downloadable files |
 | [External](External/) | External resources |
 
-Materials will be added and updated throughout the semester. Check back regularly for new content.
+Materials will be added and updated throughout the semester.
 
 ---
 
