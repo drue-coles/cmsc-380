@@ -1,11 +1,13 @@
 # Simulators
 
-## CPU Scheduling Algorithm Simulators
+## CPU Scheduling
 
-- [Simulator 1](https://scheduling-algorithm-simulator.vercel.app/)
-- [Simulator 2](https://ddpigeon.github.io/os-simulator/process_scheduling/process.html)
+- [Sim 1](https://scheduling-algorithm-simulator.vercel.app/)
+  
+- [Sim 2](https://ddpigeon.github.io/os-simulator/process_scheduling/process.html)
 
-## Page Replacement Simulators
+## Page Replacement
 
-- [Simulator 1](https://ddpigeon.github.io/os-simulator/page_replacement/page_replacement.html)
-- [Simulator 2](https://pralgorithms.bhaskarrijal.me/)
+- [Sim 1](https://ddpigeon.github.io/os-simulator/page_replacement/page_replacement.html)
+  
+- [Sim 2](https://pralgorithms.bhaskarrijal.me/)
