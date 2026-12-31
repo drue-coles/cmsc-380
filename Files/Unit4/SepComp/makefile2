@@ -1,0 +1,14 @@
+# makefile for prog7
+# make -f makefile2
+
+CC = gcc
+CFLAGS = -pedantic -Wall
+
+prog7: prog7.o prime.o
+	$(CC) $(CFLAGS) -o prog7 prog7.o prime.o
+
+prog7.o: prog7.c prime.h
+	$(CC) $(CFLAGS) -c prog7.c
+
+prime.o: prime.c prime.h
+	$(CC) $(CFLAGS) -c prime.c
