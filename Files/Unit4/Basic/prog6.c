@@ -2,7 +2,7 @@
  * An orphan is adopted by init. 
  *
  * No longer works as advertised. Linux 3.4 introduced the
- * concept of a "subreaper" — a process that can be designated 
+ * concept of a "subreaper" â€” a process that can be designated 
  * to adopt orphans within its subtree instead of init.
  *
  * Author: Drue Coles
