@@ -3,10 +3,9 @@
 | Directory | Contents |
 |---|---|
 | [Documents](Documents/) | Syllabus, guides, worksheets, etc. |
+| [Files](Files/) | Source code and other downloadable files |
 | [Homework](Homework/) | Optional assignments for exam preparation |
 | [Slides](Slides/) | Slides accompanying class discussion |
-| [Files](Files/) | Source code and other downloadable files |
-| [External](External/) | External resources |
 
 Materials will be added and updated throughout the semester.
 
