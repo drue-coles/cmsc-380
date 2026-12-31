@@ -8,8 +8,10 @@ int is_prime(int n) {
     if (n < 2) {
         return 0;
     }
-    for (int i = 2; i < n; i++) {
-        if (n % i == 0) {
+
+    // search for divisor
+    for (int div = 2; div < n; div++) {
+        if (n % div == 0) {
             return 0;
         }
     }
