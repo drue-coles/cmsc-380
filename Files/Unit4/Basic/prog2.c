@@ -15,21 +15,21 @@
 #include <unistd.h>
 
 int main() {
-  printf("Parent: I am %d.", getpid());
+	printf("Parent: I am %d.", getpid());
 
-  // The parent waits for the child as it counts down from 3. When the child
-  // reaches 1 and terminates, the parent then says goodbye.
-  if (fork() == 0) {
-    printf("\n\n\tChild: I am %d.\n", getpid());
-    for (int i = 3; i > 0; i--) {
-      printf("\t%d\n", i);
-      sleep(1);
-    }
-    printf("\tChild: I am done.\n\n");
-  } else {
-    printf("\nParent: I am waiting for my child.\n");
-    wait(NULL);
-    printf("Parent: Goodbye.\n");
-  }
-  return 0;
+	// The parent waits for the child as it counts down from 3. When the child
+	// reaches 1 and terminates, the parent then says goodbye.
+	if (fork() == 0) {
+		printf("\n\n\tChild: I am %d.\n", getpid());
+		for (int i = 3; i > 0; i--) {
+			printf("\t%d\n", i);
+			sleep(1);
+		}
+		printf("\tChild: I am done.\n\n");
+	} else {
+		printf("\nParent: I am waiting for my child.\n");
+		wait(NULL);
+		printf("Parent: Goodbye.\n");
+	}
+	return 0;
 }
