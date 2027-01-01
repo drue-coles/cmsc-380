@@ -5,12 +5,12 @@
  * Author: Drue Coles
  */
 
-#include "prime.h"
 #include <pthread.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
 #include <unistd.h>
+#include "prime.h"
 
 #define NUM_THREADS 5
 int worker_number[NUM_THREADS]; // Why does this need to be global?
