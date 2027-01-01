@@ -1,7 +1,11 @@
 /*
  * Multithreaded program to output prime numbers.
  *
- * File: create2.c
+ * $ gcc -lpthread create1.c prime
+ * ./a.out
+ * ./a.out 1000000
+ *
+ * File: create1.c
  * Author: Drue Coles
  */
 
