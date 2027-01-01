@@ -2,6 +2,8 @@
  * Creates worker threads to find large primes and outputs the results in
  * sorted order. This version has a bug.
  *
+ * gcc -lpthread join2.c prime
+ *
  * File: join1.c
  * Author: Drue Coles
  */
