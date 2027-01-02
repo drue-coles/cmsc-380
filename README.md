@@ -1,4 +1,4 @@
-# CMSC 380 – Operating Systems
+### CMSC 380 – Operating Systems | *Spring 2027*
 
 | Directory | Contents |
 |---|---|
@@ -7,8 +7,4 @@
 | [Homework](Homework/) | Optional assignments for exam preparation |
 | [Slides](Slides/) | Slides accompanying class discussion |
 
-Materials will be added and updated throughout the semester.
-
----
-
-*CMSC 380 – Operating Systems | Spring 2027*  
+*Materials will be added and updated throughout the semester.*
